@@ -67,6 +67,7 @@
       tag_health: "Gesundheit",
       tag_security: "Sicherheit",
       tag_oss: "Open Source",
+      tag_ai: "KI-Agenten",
       tag_albania: "Albanien · 2017–2019",
       work_bmw_t: "Software im Auto für BMW, MINI, Rolls-Royce und Mercedes-Benz",
       work_bmw_d:
@@ -83,6 +84,9 @@
       work_security_d:
         "Echte, veröffentlichte Android-Apps auf Schwachstellen wie Datenlecks, unsichere Verbindungen zwischen Apps oder fehlerhafte Verschlüsselung geprüft und den Teams geholfen, sie zu beheben.",
       work_belt_d: "Meine eigene Read-it-later-App, einmal geschrieben und lauffähig auf Android und iPhone.",
+      work_agent_t: "Agent zur Bearbeitung von Behördenanfragen",
+      work_agent_d:
+        "Ein Wochenend-Projekt, um zu lernen, wie KI-Agenten funktionieren, von Hand in Kotlin mit der Claude-API gebaut. Er liest die Anfrage einer Bürgerin oder eines Bürgers, prüft, welche Unterlagen fehlen, und leitet sie an die richtige Behörde weiter, oder übergibt an einen Menschen, wenn es um einen Rechtsstreit, Minderjährige oder unklare Fälle geht. Die Regeln werden im Code durchgesetzt, nicht nur im Prompt, und gegen Prompt-Injection getestet. Läuft als Ktor-Dienst in Docker auf Kubernetes.",
       work_albania_t: "Wo alles begann",
       work_albania_d:
         "Apps für albanische Unternehmen: Shëndeti (lokale Krankenhäuser finden), WebFlex (verbindet Läden und Restaurants mit den Marken, die sie verkaufen) und Baboon (Essenslieferung).",
@@ -194,6 +198,7 @@
       tag_health: "Shëndetësi",
       tag_security: "Siguri",
       tag_oss: "Open source",
+      tag_ai: "Agjentë AI",
       tag_albania: "Shqipëri · 2017–2019",
       work_bmw_t: "Softuer në makinë për BMW, MINI, Rolls-Royce dhe Mercedes-Benz",
       work_bmw_d:
@@ -211,6 +216,9 @@
         "Kam kontrolluar aplikacione Android të publikuara për dobësi si rrjedhje të dhënash, lidhje të pasigurta mes aplikacioneve dhe enkriptim të gabuar, dhe i kam ndihmuar ekipet t’i rregullojnë.",
       work_belt_d:
         "Aplikacioni im për të ruajtur artikuj për t’i lexuar më vonë, i shkruar një herë dhe që punon si në Android ashtu edhe në iPhone.",
+      work_agent_t: "Agjent për trajtimin e kërkesave shtetërore",
+      work_agent_d:
+        "Një projekt i fundjavës për të mësuar si funksionojnë agjentët AI, ndërtuar me dorë në Kotlin me API-n e Claude. Lexon kërkesën e një qytetari, kontrollon cilat dokumente mungojnë dhe e drejton te departamenti i duhur, ose ia kalon një njeriu kur është mosmarrëveshje ligjore, e mitur ose e paqartë. Rregullat zbatohen në kod, jo vetëm në prompt, dhe testohen kundër sulmeve prompt injection. Punon si shërbim Ktor në Docker mbi Kubernetes.",
       work_albania_t: "Ku fillova",
       work_albania_d:
         "Aplikacione për biznese shqiptare: Shëndeti (për të gjetur spitalet lokale), WebFlex (lidh dyqanet dhe restorantet me markat që shesin) dhe Baboon (shpërndarje ushqimi).",

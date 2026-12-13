@@ -144,6 +144,8 @@
       contact_error_message: "Bitte schreiben Sie eine kurze Nachricht.",
       theme_to_light: "Zum hellen Modus wechseln",
       theme_to_dark: "Zum dunklen Modus wechseln",
+      hire_title: "Buchen Sie mich auf",
+      hire_note: "Lieber über eine Plattform mit sicherer Zahlung? Buchen Sie mich dort.",
       links_title: "Auch zu finden auf",
 
       footer_back_to_top: "Nach oben",
@@ -275,6 +277,8 @@
       contact_error_message: "Ju lutem shkruani një mesazh të shkurtër.",
       theme_to_light: "Kalo në modalitetin e çelët",
       theme_to_dark: "Kalo në modalitetin e errët",
+      hire_title: "Më punësoni në",
+      hire_note: "Preferoni një platformë me pagesë të sigurt? Më punësoni atje.",
       links_title: "Më gjeni edhe në",
 
       footer_back_to_top: "Kthehu lart",

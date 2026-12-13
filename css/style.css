@@ -339,6 +339,8 @@ textarea.field__input{resize:vertical;min-height:150px}
 
 .links__title{margin-bottom:12px;font-family:var(--mono);font-size:13px;font-weight:400;color:var(--dim)}
 .links ul{display:grid;gap:10px;font-family:var(--mono);font-size:15px}
+.links__note{margin-bottom:12px;font-size:14px;line-height:1.45;color:var(--faint)}
+.links__title--next{margin-top:32px}
 
 /* FOOTER */
 .footer{margin-top:96px;padding:28px 0 36px;border-top:1px solid var(--line);font-family:var(--mono);font-size:13px;color:var(--dim)}
